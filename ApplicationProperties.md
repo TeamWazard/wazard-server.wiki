@@ -9,8 +9,8 @@ spring:
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver  # MySQL를 사용하고 있습니다.
     url: {DB_URL}
-    username: {DB USER ID}
-    password: {DB PWD}
+    username: {DB_USER_ID}
+    password: {DB_PWD}
   mail:  # 메일 전송을 위해 네이버 SMTP서버를 사용하고 있습니다.
     host: smtp.naver.com
     port: 465
