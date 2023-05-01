@@ -1,5 +1,5 @@
 - 메일 기능과 JPA, JWT를 사용하기 위한 기본 세팅입니다.
-- 작성 경로는 `wazard/src/main/resources` 내부에 작성해주시면 됩니다.
+- `wazard/src/main/resources` 내부에 작성해주시면 됩니다.
 
 ```yaml
 spring:
