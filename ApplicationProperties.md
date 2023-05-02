@@ -11,6 +11,9 @@ spring:
     url: {DB_URL}
     username: {DB_USER_ID}
     password: {DB_PWD}
+  multipart:
+    max-file-size: 10MB
+    max-request-size: 10MB  
   mail:  # 메일 전송을 위해 네이버 SMTP서버를 사용하고 있습니다.
     host: smtp.naver.com
     port: 465
@@ -42,6 +45,18 @@ spring:
     atkKey: {JWT_KEY}
     live:
       atk: {VALID_TIME}
+
+cloud:
+  aws:
+    credentials:
+      access-key: {IAM_ACCESSKEY}  # IAM 계정의 accessKey
+      secret-key: {IAM_SECRETKEY}  # IAM 계정의 secretKey
+    region:
+      static: {BUCKET_REGION}  # 버킷의 리전
+    s3:
+      bucket: {BUCKET_NAME}
+    stack:
+      auto: false
 
 logging:
   level:
