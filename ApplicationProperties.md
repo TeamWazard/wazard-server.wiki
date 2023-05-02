@@ -3,6 +3,10 @@
 
 ```yaml
 spring:
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
   mvc:
     path-match:
       matching-strategy: ant_path_matcher
