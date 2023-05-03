@@ -11,7 +11,7 @@ spring:
     path-match:
       matching-strategy: ant_path_matcher
   datasource:
-    driver-class-name: com.mysql.cj.jdbc.Driver  # MySQL를 사용하고 있습니다.
+    driver-class-name: {DRIVER_NAME}
     url: {DB_URL}
     username: {DB_USER_ID}
     password: {DB_PWD}
@@ -42,7 +42,7 @@ spring:
     properties:
       hibernate:
         format_sql: true
-    database-platform: org.hibernate.dialect.MySQL8Dialect  # 현재 저희 서버는 MySQL를 사용하고 있습니다.
+    database-platform: {DIALECT}
 
   jwt:
     header: Authorization
